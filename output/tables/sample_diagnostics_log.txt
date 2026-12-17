@@ -1,0 +1,29 @@
+listings rows=1,000 unique ids=1,000
+monthly rows=31,532 listings=1,000 period=2012-01..2019-12
+duplicate listing-months: 0
+vacant+reserved == days in month: 1.0
+ids only in listings: 0 | only in monthly: 0
+listings with internal gaps: 9
+missing listing-months within observed spans: 159
+                 listings    min_id    max_id
+first   last                                 
+2012-01 2019-12        50     23710   4977078
+2012-08 2019-06         1   7314393   7314393
+        2019-12        22   2862450   7931126
+2014-01 2019-12        39   2898802  11995979
+2015-06 2019-06         4  13170465  17810356
+        2019-12       115   6434394  19992030
+2016-10 2019-06         6  16617613  35512569
+        2019-12       315  12910726  36388004
+2018-03 2019-06         3   3145166  33303250
+        2019-12        45   6704809  35496816
+2019-08 2019-12       400   2795065  46947869
+
+Occupancy inside vs outside entry window:
+                  listing_months   mean  share_100  share_0
+in_entry_window                                           
+False                     25545  0.318      0.147    0.505
+True                       5987  0.957      0.942    0.036
+listings at 100% in every month they appear: 287
+
+Overlap with visit data (2017+): 36 months, 22,802 of 31,532 listing-months (72%)

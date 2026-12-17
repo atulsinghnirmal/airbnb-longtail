@@ -1,0 +1,4 @@
+Raw rows: 31,532; retained rows: 20,933
+bg: 76,512 rows, 797 areas, 96 months; checks passed.
+zcta: 66,048 rows, 688 areas, 96 months; checks passed.
+These checks verify aggregate consistency, not actual Airbnb bookings.

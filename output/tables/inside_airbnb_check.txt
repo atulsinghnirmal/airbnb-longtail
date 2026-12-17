@@ -1,0 +1,18 @@
+IA listings with reviews: 50,955 | AirROI listings: 1,000 | in both: 14
+AirROI tracking lag vs first review (months):
+ count    14.0
+mean    -24.9
+std      26.0
+min     -73.0
+25%     -36.8
+50%     -24.0
+75%     -14.2
+max      42.0
+Name: lag_months, dtype: float64
+              listing_months  ...  corr_reviews_reserved
+entry_window                  ...                       
+False                  565.0  ...                  0.619
+True                    84.0  ...                  0.068
+
+[2 rows x 4 columns]
+AirROI listing-months after the listing's last IA review: 0.0%
